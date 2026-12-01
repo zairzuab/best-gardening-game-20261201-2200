@@ -1,0 +1,43 @@
+/* Sunpetal Hollow — page chrome around the garden canvas. */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #2b2118;
+  color: #f3e9d2;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+
+.stage {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px;
+}
+
+canvas#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  cursor: pointer;
+  background: #bfe8ff;
+}
+
+.help {
+  margin-top: 12px;
+  padding: 12px 18px;
+  border-radius: 12px;
+  background: #3a2d20;
+  line-height: 1.5;
+}
+
+.help h1 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  color: #ffd23f;
+}
+
+.help p {
+  margin: 6px 0;
+  font-size: 15px;
+}
